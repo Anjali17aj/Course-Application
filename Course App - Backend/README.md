@@ -33,7 +33,7 @@ File: `src/main/resources/application.properties`
 | Port     | `9090`     |
 | Database | `mycourse` |
 | User     | `root`     |
-| Password | `manager`  |
+| Password | `--`  |
 
 Create the database:
 
